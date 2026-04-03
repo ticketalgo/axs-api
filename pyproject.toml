@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ticketalgo-live-sdk"
+version = "0.1.0"
+description = "Minimal Python SDK for TicketAlgo Live API"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "TicketAlgo" }]
+dependencies = [
+  "requests>=2.31.0",
+]
+keywords = ["ticketalgo", "tickets", "api", "sdk", "live"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://ticketalgo.com"
+Repository = "https://github.com/ticketalgo/axs-api"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ticketalgo_sdk*"]
